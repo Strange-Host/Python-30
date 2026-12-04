@@ -1,1 +1,2 @@
 30 days of python challenge Every day I'll make an entry into this for the next 30 days or so beginning with this on 12.3.2026.
+I just completed day 1 and I learnt what the Euclidisian distance is on 12.4.2026. I pushed the changes today. See you next time kid.
